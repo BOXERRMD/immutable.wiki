@@ -31,11 +31,13 @@ print(myDict.get('key1')) #print : 'value1'
 
 ### _func_ `set(key: list, value: Any)`
 Update/create a value from a key in immutable `Dict_`
-- key : _Any_ -> A key to `Dict_` object
+- key : _Any_ -> A list keys to `Dict_` object
 - value : _Any_ -> A value to `Dict_` object
 ```python
-myDict = Dict_(types=[[str], bool])
-myDict.set('NewKey', True) #create a new key 'Newkey' with 'True' value
+myDict = Dict_(dictionary={'key1': {'key2': False}}, types=[[str], bool])
+myDict.set(['key1', 'key2'], True) #update the key 'key2' with 'True' value
+myDict.set(['key1', 'newKey'], 100) #create a new key 'newKey' with '100' value
+
 ```
 **Exception** : 
 - `DictTypeKeyError` : raise if a type key is not in the parameter `types[0]` from `Dict_` object
