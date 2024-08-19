@@ -17,22 +17,23 @@ Dict_(types=[[str], bool]) #allow str type for dictionary key | allow bool type 
 
 
 ### _func_ `get(key: Any)`
-Return a value from a key.
-- key : _Any_ -> A key to `Dict_` object
+Return a value from a list of keys.
+- key : _list_ -> A list of keys to `Dict_` object
 ```python
-myDict = Dict_({'key1': 'value1'})
-print(myDict.get('key1')) #print : 'value1'
+myDict = Dict_({'key1': 'value1', 'key2': {'key3': 'value2'}})
+print(myDict.get(['key1'])) #print : 'value1'
+print(myDict.get(['key2', 'key3'])) #print : 'value2'
 ```
 **Exception** :
-- `KeyError` : raise if the key is not found
+- `DictKeyError` : raise if a key is not found
 
 
 
 
 ### _func_ `set(key: list, value: Any)`
 Update/create a value from a key in immutable `Dict_`
-- key : _Any_ -> A list keys to `Dict_` object
-- value : _Any_ -> A value to `Dict_` object
+- key : _list_ -> A list keys to `Dict_` object
+- value : _list_ -> A value to `Dict_` object
 ```python
 myDict = Dict_(dictionary={'key1': {'key2': False}}, types=[[str], bool])
 myDict.set(['key1', 'key2'], True) #update the key 'key2' with 'True' value
