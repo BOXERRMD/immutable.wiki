@@ -61,9 +61,9 @@ Ex :
 myDict2 = Dict_({'key2': Dict_({'key3': 'value3'})})
 
 print(myDict2.dict_['key2']) # print : <immutableType.Dict.Dict_ object at ...>
-myDict2.set(myDict2.dict_['key2'].keys()[0], 1)
+myDict2.set(myDict2.dict_['key2', 'key3'], 1) #raise an error
 
-myDict2.dict_['key2'] = 3
+myDict2.dict_['key2']['key3'] = 3 #not raise any error because is a dict type and not an Dict_ object
 ```
 
 
