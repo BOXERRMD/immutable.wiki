@@ -2,7 +2,7 @@
 
 ## _class_ `Dict_(dictionary: dict = {}, types: list[list[Type[Union[int, str, float, bool, tuple]]], Any] = None)`
 Create a `Dict_` object to replace `dict` type.
-- `dictionary` : _dict_ -> A optional lambda dictionary input by the user
+- `dictionary` : _dict_ -> A optional lambda dictionary input by the user.
 - `types` : _list_ -> A optional list to allow key and value types. 
 - - Ex : 
 ```python
@@ -10,8 +10,8 @@ Dict_(types=[[str], bool]) #allow str type for dictionary key | allow bool type 
 ```
 **Exception** :
 - `DictError` : raise if the parameter `dictionary` is not a dict type.
-- `DictTypeKeyError` : raise if a type key is not in the parameter `types[0]`
-- `DictTypeValueError` : raise if a type value is not in the parameter `types` 
+- `DictTypeKeyError` : raise if a type key is not in the parameter `types[0]`.
+- `DictTypeValueError` : raise if a type value is not in the parameter `types`. 
 
 
 
@@ -41,13 +41,13 @@ myDict.set(['key1', 'newKey'], 100) #create a new key 'newKey' with '100' value
 
 ```
 **Exception** : 
-- `DictTypeKeyError` : raise if a type key is not in the parameter `types[0]` from `Dict_` object
-- `DictTypeValueError` : raise if a type value is not in the parameter `types` from `Dict_` object
+- `DictTypeKeyError` : raise if a type key is not in the parameter `types[0]` from `Dict_` object.
+- `DictTypeValueError` : raise if a type value is not in the parameter `types` from `Dict_` object.
 
 
 
 ### _property_ `dict_`
-Return a dict (mutable if all other value in the dict is not a immutable class)
+Return a dict (mutable if all other value in the dict is not an immutable class)
 ```python
 myDict = Dict_({'key1': 'value1'})
 print(myDict.dict_) #print : '{'key1': 'value1'}'
@@ -69,6 +69,25 @@ myDict2.dict_['key2']['key3'] = 3 #not raise any error because is a dict type an
 
 
 
+
+## _class_ `List_(_list: list[Any] = [], types: list[type] = None)`
+Create a `List_` object to replace `list` type.
+- `_list`: _list_ -> A list.
+- `types`: _list_ -> A list fill in types allowed in the `_list`.
+- - Ex : 
+```python
+List_([1, 2, 3, True], types=[int, bool]) # Allowed 'int' and 'bool' types in the list
+```
+**Exception** :
+- `ListError` : raise if the parameter `_list` is not a list type.
+- `ListTypeError` : raise if an argument type is not in `types`.
+
+
+### _property_ `list_`
+Return a list (mutable if all other value in the list is not an immutable class)
+**Exception** :
+- `ListError` : raise if the setter is not a list
+- `ListTypeError` raise if an argument type is not in `types`.
 
 
 
