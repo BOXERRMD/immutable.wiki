@@ -30,7 +30,7 @@ print(myDict.get(['key2', 'key3'])) #print : 'value2'
 
 
 
-### _func_ `set(key: list, value: Any)`
+### _func_ `set(key: list[str | int], value: Any)`
 Update/create a value from a key in immutable `Dict_`
 - key : _list_ -> A list keys to `Dict_` object
 - value : _list_ -> A value to `Dict_` object
