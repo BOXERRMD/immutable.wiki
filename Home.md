@@ -1,6 +1,6 @@
 # Immutable Python
 
-Welcome to the Imuutable module wiki!
+Welcome to the Immutable module wiki!
 
 Here you'll find the various classes and functions for transforming your types into immutable types.
 
@@ -16,3 +16,23 @@ You'll need to pass your variables into a type-specific class to use it immutabl
 - tuple
 - list
 - dict
+
+## Ex : 
+```python
+from immutableType import Str_
+
+helloWorld = Str('Hello World !')
+
+print(helloWorld.str_)
+```
+
+```python
+>>> Hello World !
+```
+
+```python
+helloWorld = 1234
+```
+```python
+>>> Expected a string, got int
+```
