@@ -1,6 +1,6 @@
 # Class
 
-## _class_ `Dict_(dictionary: dict = {}, types: list[list[type], type] = None)`
+## _class_ `Dict_(dictionary: dict = {}, types: list[list[Type[Union[int, str, float, bool, tuple]]], Any] = None)`
 Create a `Dict_` object to replace `dict` type.
 - `dictionary` : _dict_ -> A optional lambda dictionary input by the user
 - `types` : _list_ -> A optional list to allow key and value types. 
@@ -16,7 +16,7 @@ Dict_(types=[[str], bool]) #allow str type for dictionary key | allow bool type 
 
 
 
-### _func_ `get(key: Any)`
+### _func_ `get(key: Union[list[Union[str, int, tuple, float, bool]]])`
 Return a value from a list of keys.
 - key : _list_ -> A list of keys to `Dict_` object
 ```python
@@ -30,7 +30,7 @@ print(myDict.get(['key2', 'key3'])) #print : 'value2'
 
 
 
-### _func_ `set(key: list[str | int], value: Any)`
+### _func_ `set(key: Union[list[Union[str, int, tuple, float, bool]]], value: Any)`
 Update/create a value from a key in immutable `Dict_`
 - key : _list_ -> A list keys to `Dict_` object
 - value : _list_ -> A value to `Dict_` object
