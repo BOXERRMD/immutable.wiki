@@ -90,4 +90,72 @@ Return a list (mutable if all other value in the list is not an immutable class)
 - `ListTypeError` raise if an argument type is not in `types`.
 
 
+## _class_ `Tuple_(_tuple: tuple[Any])`
+Create a `Tuple_` object to replace `tuple` type.
+- `_tuple` : _tuple_ -> A tuple
+- - Ex : 
+```python
+MyTuple = Tuple_((1, 2, 3, True)) # Allowed 'int' and 'bool' types in the tuple.
+MyTuple.tuple_ = ('Hello world !', True) #Raise an TupleError
+```
+**Exception** :
+- `TupleError` : raise if the parameter `_tuple` is not a tuple.
 
+### _property_ `tuple_`
+Return a tuple mutable.
+**Exception** : 
+- `TupleError` : raise if the new value is not a tuple.
+
+
+## _class_ `Str_(string: str)`
+Create a `Str_` object to replace `str` type.
+- `string` : _str_ -> A string
+- - Ex : 
+```python
+MyStr = Str_('Hello world !')
+MyStr.str_ = 'Good bye !'  # It's all good
+MyStr.str_ = 123  # Raise an StrError
+```
+**Exception** :
+- `StrError` : raise if the parameter `string` is not a str.
+
+### _property_ `str_`
+Return a str.
+**Exception** : 
+- `StrError` : raise if the new value is not a str.
+
+
+## _class_ `Int_(integer: int)`
+Create a `Int_` object to replace `int` type.
+- `integer` : _int_ -> An integer
+- - Ex : 
+```python
+MyInt = Int_(123)
+MyInt.int_ = 456  # It's all good
+MyInt.int_ = 'Hello world !'  # Raise an IntError
+```
+**Exception** :
+- `IntError` : raise if the parameter `integer` is not a int.
+
+### _property_ `int_`
+Return an int.
+**Exception** : 
+- `IntError` : raise if the new value is not a int.
+
+
+## _class_ `Bool_(boolean: bool)`
+Create a `Bool_` object to replace `bool` type.
+- `boolean` : _bool_ -> A boolean
+- - Ex : 
+```python
+MyBool = Bool_(True)
+MyBool.bool_ = False  # It's all good
+MyBool.bool_ = 'Hello world !'  # Raise an BoolError
+```
+**Exception** :
+- `BoolError` : raise if the parameter `boolean` is not a bool.
+
+### _property_ `bool_`
+Return a bool.
+**Exception** : 
+- `BoolError` : raise if the new value is not a bool.
